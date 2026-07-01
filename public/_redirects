@@ -1,2 +1,4 @@
+/runna    https://runna-strava.vercel.app    301!
+/runna/*  https://runna-strava.vercel.app/:splat  301!
 /menu    /assets/menu.pdf    200
 /wafflekart    /assets/waffleKartByAditya.pdf    200
