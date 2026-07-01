@@ -15,7 +15,10 @@ const setLighting = (scene: THREE.Scene) => {
 
   const pointLight = new THREE.PointLight(0xc2a4ff, 0, 100, 3);
   pointLight.position.set(3, 12, 4);
-  pointLight.castShadow = true;
+  // No shadow: a point light shadow re-renders the scene 6x/frame (cube map).
+  // This light is just the soft monitor glow — its shadow is imperceptible but
+  // was the single most expensive thing in the render loop.
+  pointLight.castShadow = false;
   scene.add(pointLight);
 
   new RGBELoader()
