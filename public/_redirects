@@ -2,3 +2,5 @@
 /runna/*  https://runna-strava.vercel.app/:splat  301!
 /menu    /assets/menu.pdf    200
 /wafflekart    /assets/waffleKartByAditya.pdf    200
+/sushipop    /assets/sushipop.html    200
+/sushipop/   /assets/sushipop.html    200
